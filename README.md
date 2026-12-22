@@ -42,3 +42,7 @@ Only Apple's Command Line Tools are needed, not Xcode.
 ```
 
 `@State` is avoided on purpose: its macro ships only with Xcode.
+
+## License
+
+[MIT](LICENSE)
